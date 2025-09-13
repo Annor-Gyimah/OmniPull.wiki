@@ -23,6 +23,10 @@ You can add downloads in three ways:
 
    *   Click Download with OmniPull to queue downloads directly from your browser.
 
+
+***
+
+
 2️⃣ Managing Downloads
 
 * Queues
@@ -40,6 +44,9 @@ You can add downloads in three ways:
   *  Use the built-in scheduler to start downloads at a specific time.
  
 
+***
+
+
 3️⃣ After the Download
 
 * Built-in File Converter
@@ -49,6 +56,9 @@ You can add downloads in three ways:
 * Cloud Sync
 
   *  Send completed downloads to your connected cloud storage for backup or sharing.
+
+
+***
 
 
 4️⃣ Tips for Best Experience
