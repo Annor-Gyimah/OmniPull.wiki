@@ -1,18 +1,44 @@
 Welcome to the OmniPull wiki!
 
 OmniPull is a modern, cross-platform download manager built with PySide6 (Qt for Python).
-It supports multiple download engines (aria2c, yt-dlp, curl), a sleek modern UI, queue management, and seamless browser integration.
+It combines speed, stability, and a sleek user interface with support for multiple engines and cloud integration.
 
-⚡ Key Features
+✨ Key Features
 
-Multiple download engines
+⚡ Multiple Download Engines: aria2c, yt-dlp, and curl.
 
-Clipboard & browser integration
+🎨 Modern UI: dark theme, rounded elements, and intuitive navigation.
 
-Queue scheduling, pause/resume
+📋 Clipboard & Browser Integration: auto-detect links or send from your browser extension.
 
-Built-in file converter
+📂 Queue Management: organize downloads into queues, pause/resume, and schedule start times.
 
-Cloud storage integration
+🔄 Built-in File Converter: convert videos and audio after download.
 
-Cross-platform (Windows, Linux, macOS)
+☁️ Cloud Storage Integration: sync files directly to cloud services.
+
+🛡 Enhanced Security: safe link handling and verified merges.
+
+🖥 Cross-Platform: available on Windows, Linux, and macOS.
+
+🚀 Why OmniPull?
+
+Unlike traditional download managers, OmniPull:
+
+Combines multiple engines for maximum compatibility.
+
+Is completely redesigned for modern performance (v2.0.0 is 50% faster than v1.x).
+
+Offers a modular architecture for better stability and scalability.
+
+Is open and community-driven, built with transparency in mind.
+
+📦 Platforms Supported
+
+Windows: Standalone installer & portable version.
+
+Linux: .deb package (Debian/Ubuntu/Mint) & AppImage.
+
+macOS: .dmg installer with drag-and-drop installation.
+
+
