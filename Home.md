@@ -43,7 +43,7 @@ macOS: .dmg installer with drag-and-drop installation.
 
 🔗 Quick Links
 
-[Installation Guide](https://www.pythonanywhere.com/login/)
+[Installation Guide](https://github.com/Annor-Gyimah/OmniPull/wiki/Installation-Guide)
 
 Getting Started[text](url)
 
