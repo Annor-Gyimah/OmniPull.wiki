@@ -41,4 +41,14 @@ Linux: .deb package (Debian/Ubuntu/Mint) & AppImage.
 
 macOS: .dmg installer with drag-and-drop installation.
 
+🔗 Quick Links
 
+Installation Guide[[text](https://www.pythonanywhere.com/login/)](url)
+
+Getting Started[text](url)
+
+Features[text](url)
+
+Troubleshooting[text](url)
+
+Contributing[text](url)
