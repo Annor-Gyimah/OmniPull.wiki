@@ -12,16 +12,16 @@ We welcome contributions from the community to make OmniPull better! Whether you
 
 2. Clone Your Fork
 
-   `
+   ```
      git clone https://github.com/Annor-Gyimah/OmniPull.git
      cd OmniPull
-   `
+   ```
 
 3. Create a Feature Branch
 
-   `
+   ```
      git checkout -b feature/my-new-feature
-   `
+   ```
 
 4. Make Changes
 
@@ -31,15 +31,15 @@ We welcome contributions from the community to make OmniPull better! Whether you
 
 5. Commit Your Changes
 
-   `
+   ```
      git commit -m "Add: short description of your change"
-   `
+   ```
 
 6. Push to Your Fork
 
-   ` 
+   ``` 
     git push origin feature/my-new-feature
-   `
+   ```
 
 7. Open a Pull Request
 
@@ -47,6 +47,9 @@ We welcome contributions from the community to make OmniPull better! Whether you
 
    * Click New Pull Request and describe your changes clearly.
 
+
+
+***
 
 🔹 Code Guidelines
 
@@ -57,6 +60,10 @@ We welcome contributions from the community to make OmniPull better! Whether you
    * Group related changes into a single PR.
 
    * Include comments where necessary.
+
+
+***
+
 
 🔹 Reporting Issues
 
@@ -73,11 +80,19 @@ We welcome contributions from the community to make OmniPull better! Whether you
 
        * Screenshots/logs (if applicable)
 
+
+***
+
+
 🔹 Feature Requests
 
    * Open a Discussion or Feature Request Issue.
 
    * Clearly describe the feature, its purpose, and possible implementation ideas.
+
+
+***
+
 
 🔹 Documentation
 
@@ -89,3 +104,6 @@ You can also help by:
 
   * Adding screenshots or diagrams. 
   
+
+
+***
