@@ -51,4 +51,4 @@ macOS: .dmg installer with drag-and-drop installation.
 
 [FAQ](https://github.com/Annor-Gyimah/OmniPull/wiki/FAQ)
 
-[Contributing([url](https://github.com/Annor-Gyimah/OmniPull/wiki/Contributing)
+[Contributing](https://github.com/Annor-Gyimah/OmniPull/wiki/Contributing)
