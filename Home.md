@@ -43,7 +43,7 @@ macOS: .dmg installer with drag-and-drop installation.
 
 🔗 Quick Links
 
-Installation Guide[[text](https://www.pythonanywhere.com/login/)](url)
+[Installation Guide](https://www.pythonanywhere.com/login/)
 
 Getting Started[text](url)
 
