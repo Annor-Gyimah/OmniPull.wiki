@@ -19,6 +19,9 @@ OmniPull is packed with powerful features designed to make downloading faster, s
    💡 You can choose your preferred engine from the settings panel.
 
 
+***
+
+
 🔹 Queue Management
 
 * Organize and control your downloads with advanced queue features:
@@ -32,6 +35,9 @@ OmniPull is packed with powerful features designed to make downloading faster, s
 * Automatically skip already completed items when resuming.
 
 
+***
+
+
 🔹 Clipboard & Browser Integration
 
 * Adding downloads is seamless:
@@ -39,6 +45,10 @@ OmniPull is packed with powerful features designed to make downloading faster, s
 * Clipboard Monitoring – OmniPull detects copied URLs and prompts you to add them.
 
 * Browser Extensions – Send links directly from Firefox or Edge via native messaging.
+
+
+***
+
 
 🔹 Built-in File Converter
 
@@ -51,6 +61,9 @@ OmniPull is packed with powerful features designed to make downloading faster, s
 * Uses FFmpeg under the hood for reliable conversion.
 
 
+***
+
+
 🔹 Enhanced Security
 
 * OmniPull ensures downloads are handled safely:
@@ -61,6 +74,10 @@ OmniPull is packed with powerful features designed to make downloading faster, s
 
 * No external data collection – all operations stay local.
 
+
+***
+
+
 🔹 Performance & Resource Management
 
 * Optimized threading for smoother multitasking.
@@ -68,3 +85,6 @@ OmniPull is packed with powerful features designed to make downloading faster, s
 * Uses 50% less CPU and memory compared to v1.x.
 
 * New architecture ensures better stability under heavy loads.
+
+
+***
