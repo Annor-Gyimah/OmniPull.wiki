@@ -2,6 +2,10 @@
 
 Follow the steps below to install OmniPull on your system. OmniPull is available for Windows, Linux, and macOS.
 
+
+***
+
+
 🔹 Windows
 
    Standalone (Recommended - Full Package)
@@ -12,13 +16,17 @@ Follow the steps below to install OmniPull on your system. OmniPull is available
 
 3. Once installed, launch OmniPull from the Start Menu or Desktop shortcut.
 
-Lite (Dependencies to be Installed)
+Portable (Dependencies to be Installed)
 
 1. Download the Lite Version (omnipull_v2.0.0_portable.exe) from the [Releases page](https://github.com/Annor-Gyimah/OmniPull/releases)
 
 2. Run the installer and follow the setup instructions.
 
 3. Once installed, launch OmniPull from the Start Menu or Desktop shortcut and install FFmpeg following the popup instrustions.
+
+
+
+***
 
 
 🔹 Linux
@@ -30,8 +38,9 @@ Debian/Ubuntu/Mint (.deb Package)
 
 3. Install using:
 
-  `sudo dpkg -i omnipull_2.0.0_amd64.deb
-  `
+    ```
+    sudo dpkg -i omnipull_2.0.0_amd64.deb
+    ```
 
 4. Launch OmniPull from the Applications Menu. 
 
@@ -41,13 +50,15 @@ AppImage (Universal)
 
 2. Make it executable:
 
-`chmod +x OmniPull-2.0.0.AppImage
-`
+   ```    
+    chmod +x OmniPull-2.0.0.AppImage
+   ```
 
 3. Run the AppImage:
 
-`./OmniPull-2.0.0.AppImage
-` 
+   ```
+    ./OmniPull-2.0.0.AppImage
+   ``` 
 
 🔹 macOS
 
@@ -68,12 +79,13 @@ AppImage (Universal)
 
 * On Linux/macOS: install via package manager 
 
-`
-sudo apt install ffmpeg
-`
+   ```
+    sudo apt install ffmpeg
+   ```
 
-`brew install ffmpeg
-`
+   ```   
+    brew install ffmpeg
+   ```
 
 * On Windows: bundled with OmniPull installer (no extra step needed).
 
