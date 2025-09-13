@@ -60,6 +60,9 @@ AppImage (Universal)
     ./OmniPull-2.0.0.AppImage
    ``` 
 
+***
+
+
 🔹 macOS
 
 1. Download the .dmg installer from the [Releases page](https://github.com/Annor-Gyimah/OmniPull/releases)
@@ -91,4 +94,6 @@ AppImage (Universal)
 
 * For browser integration, set up the OmniPull extension for Firefox or Microsoft Edge 
 [See Configuration](url)
+
+***
 
