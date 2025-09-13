@@ -45,10 +45,10 @@ macOS: .dmg installer with drag-and-drop installation.
 
 [Installation Guide](https://github.com/Annor-Gyimah/OmniPull/wiki/Installation-Guide)
 
-Getting Started[text](url)
+[Getting Started](https://github.com/Annor-Gyimah/OmniPull/wiki/Getting-Started)
 
-Features[text](url)
+[Features](https://github.com/Annor-Gyimah/OmniPull/wiki/Features)
 
-Troubleshooting[text](url)
+[FAQ](https://github.com/Annor-Gyimah/OmniPull/wiki/FAQ)
 
-Contributing[text](url)
+[Contributing([url](https://github.com/Annor-Gyimah/OmniPull/wiki/Contributing)
